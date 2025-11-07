@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">interface_learn</string>
+    <string name="email">email</string>
+    <string name="password">password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="welcome">Welcome!</string>
+    <string name="phone">phone</string>
 </resources>
