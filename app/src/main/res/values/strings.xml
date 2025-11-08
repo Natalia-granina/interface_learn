@@ -5,4 +5,7 @@
     <string name="sign_in">Sign in</string>
     <string name="welcome">Welcome!</string>
     <string name="phone">phone</string>
+    <string name="hi_there_are_some_new_content">Hi, there are some new content</string>
+    <string name="i_believe_i_can_fly">I believe I can fly</string>
+    <string name="next"><![CDATA[Next ->]]></string>
 </resources>
