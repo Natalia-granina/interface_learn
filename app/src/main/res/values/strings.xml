@@ -8,4 +8,10 @@
     <string name="hi_there_are_some_new_content">Hi, there are some new content</string>
     <string name="i_believe_i_can_fly">I believe I can fly</string>
     <string name="next"><![CDATA[Next ->]]></string>
+    <string name="there_are_table">There are table</string>
+    <string name="there_is_table">THERE IS TABLE</string>
+    <string name="she_said_you_think_the_devil">She said, \'You think the devil has horns? Well, so did I But I was wrong, his hair is combed and he wears a suit and tie He\'s nice, polite, he\'ll catch you by surprise A smile so bright, you\'d never bat an eye</string>
+    <string name="she_said_you_think_translation">Она сказала: «Ты думаешь, у дьявола есть рога? Я так же думала. Но я ошибалась, он причёсан и носит костюм и галстук. Он мил, вежлив, застанет тебя врасплох, Его улыбка такая яркая, что ты и глазом не моргнёшь»</string>
+    <string name="rendo">rendo</string>
+    <string name="undo"> undo</string>
 </resources>

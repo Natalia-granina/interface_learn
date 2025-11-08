@@ -1,6 +1,115 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <TableLayout
+        android:layout_width="319dp"
+        android:layout_height="574dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="100dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TableRow
+            android:layout_width="319dp"
+            android:layout_height="97dp"
+            android:layout_margin="20dp">
+
+            <TextView
+                android:id="@+id/textView1"
+                android:layout_width="129dp"
+                android:layout_height="match_parent"
+                android:text="@string/there_is_table"
+                android:textAlignment="center" />
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="139dp"
+                android:layout_height="match_parent"
+                android:text="@string/there_is_table"
+                android:textAlignment="center" />
+
+
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="20dp">
+
+            <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="140dp"
+                android:layout_height="195dp"
+                app:srcCompat="@drawable/scheme" >
+            </ImageView>
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="140dp"
+                android:layout_height="195dp"
+                app:srcCompat="@drawable/brand" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_margin="20dp">
+
+            <Button
+                android:id="@+id/button1"
+                android:backgroundTint="@color/design_default_color_error"
+                android:text="@string/rendo" />
+
+            <Button
+                android:id="@+id/button2"
+                android:text="@string/undo"
+                />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="78dp"
+            android:layout_margin="20dp" >
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="129dp"
+                android:layout_height="match_parent"
+                android:text="@string/she_said_you_think_the_devil"
+                android:textAlignment="center"
+                tools:ignore="ExtraText" />
+
+            <TextView
+                android:id="@+id/textView4"
+                android:layout_width="139dp"
+                android:layout_height="match_parent"
+                android:text="@string/she_said_you_think_translation"
+                android:textAlignment="center" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="20dp" >
+            <ImageView
+                android:id="@+id/imageView3"
+                android:layout_width="140dp"
+                android:layout_height="195dp"
+                app:srcCompat="@drawable/scheme" >
+            </ImageView>
+
+            <ImageView
+                android:id="@+id/imageView4"
+                android:layout_width="140dp"
+                android:layout_height="195dp"
+                app:srcCompat="@drawable/brand" />
+        </TableRow>
+    </TableLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
