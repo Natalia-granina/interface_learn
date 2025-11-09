@@ -2,7 +2,7 @@
     <string name="app_name">interface_learn</string>
     <string name="email">email</string>
     <string name="password">password</string>
-    <string name="sign_in">Sign in</string>
+    <string name="log_in">Log in</string>
     <string name="welcome">Welcome!</string>
     <string name="phone">phone</string>
     <string name="hi_there_are_some_new_content">Hi, there are some new content</string>
