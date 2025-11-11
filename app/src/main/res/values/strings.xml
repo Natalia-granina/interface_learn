@@ -14,4 +14,7 @@
     <string name="she_said_you_think_translation">Она сказала: «Ты думаешь, у дьявола есть рога? Я так же думала. Но я ошибалась, он причёсан и носит костюм и галстук. Он мил, вежлив, застанет тебя врасплох, Его улыбка такая яркая, что ты и глазом не моргнёшь»</string>
     <string name="rendo">rendo</string>
     <string name="undo"> undo</string>
+    <string name="color">Color</string>
+    <string name="white">White</string>
+    <string name="pink">Pink</string>
 </resources>
