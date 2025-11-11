@@ -19,4 +19,7 @@
     <string name="pink">Pink</string>
     <string name="switch1">Switch theme</string>
     <string name="switch2">Switch main color</string>
+    <string name="image_btn1">Make background radial</string>
+    <string name="image_btn2">Make background purple with blue bubbles</string>
+    <string name="image_btn3">Make background light-blue</string>
 </resources>
