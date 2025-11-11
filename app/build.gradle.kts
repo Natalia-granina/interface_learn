@@ -1,3 +1,5 @@
+
+
 plugins {
     alias(libs.plugins.android.application)
 }
@@ -32,7 +34,7 @@ android {
 }
 
 dependencies {
-
+    /*implementation(libs.material.v180)*/
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)

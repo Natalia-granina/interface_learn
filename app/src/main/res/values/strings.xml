@@ -17,4 +17,6 @@
     <string name="color">Color</string>
     <string name="white">White</string>
     <string name="pink">Pink</string>
+    <string name="switch1">Switch theme</string>
+    <string name="switch2">Switch main color</string>
 </resources>
