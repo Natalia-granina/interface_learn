@@ -22,4 +22,6 @@
     <string name="image_btn1">Make background radial</string>
     <string name="image_btn2">Make background purple with blue bubbles</string>
     <string name="image_btn3">Make background light-blue</string>
+    <string name="this_is_the_last_activity">This is the last activity</string>
+    <string name="the_end">The end</string>
 </resources>
